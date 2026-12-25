@@ -1,0 +1,12 @@
+#ifndef ENTITYTYPES_HPP_INCLUDED
+#define ENTITYTYPES_HPP_INCLUDED
+
+enum EntityTypes
+{
+    HUNTER,
+    ZOMBIE,
+    BULLET,
+    PROPS
+};
+
+#endif // ENTITYTYPES_HPP_INCLUDED
